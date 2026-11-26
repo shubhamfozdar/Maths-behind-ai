@@ -1,0 +1,4 @@
+split,slices,liver,tumor,patients
+train,40838,13483,4919,92
+val,4340,1372,319,13
+test,13460,4303,1913,26

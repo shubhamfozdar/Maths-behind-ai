@@ -1,0 +1,6 @@
+metric,value
+"HD95 tumor (px @512², median)",34.91424919657297
+"HD95 tumor (px @512², mean)",51.88956994963329
+slice detection sensitivity,0.7553580763199164
+slice detection specificity,0.9240495366761929
+slice detection precision,0.6223083548664944

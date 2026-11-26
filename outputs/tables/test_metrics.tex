@@ -1,0 +1,15 @@
+\begin{table}
+\caption{Test-set segmentation performance of Swin-UNet.}
+\label{tab:results}
+\begin{tabular}{lllllll}
+\toprule
+Class & Level & Dice & IoU & Precision & Recall & Specificity \\
+\midrule
+Liver & Pooled pixels & 0.8335 & 0.7146 & 0.8099 & 0.8586 & 0.9958 \\
+Liver & Per patient (n=26), mean ± SD & 0.8310 ± 0.0731 & 0.7170 ± 0.1025 & 0.8188 ± 0.0912 & 0.8518 ± 0.0921 & 0.9950 ± 0.0035 \\
+Tumor & Pooled pixels & 0.5824 & 0.4108 & 0.5900 & 0.5750 & 0.9993 \\
+Tumor & Per patient (n=24), mean ± SD & 0.3516 ± 0.2903 & 0.2521 ± 0.2320 & 0.4068 ± 0.3451 & 0.3829 ± 0.2836 & 0.9993 ± 0.0007 \\
+Tumor & Per slice, tumor slices (n=1913), mean ± SD & 0.3877 ± 0.3419 & 0.3002 ± 0.2845 & 0.7048 ± 0.3270 & 0.4058 ± 0.3699 & 0.9970 ± 0.0044 \\
+\bottomrule
+\end{tabular}
+\end{table}

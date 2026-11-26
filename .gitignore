@@ -1,0 +1,21 @@
+# --- datasets ---
+images/
+masks/
+
+# --- paper ---
+paper/
+
+# --- archives ---
+*.zip
+
+# --- large regenerable cache (~7 GB, rebuilt automatically by the notebook) ---
+outputs/cache/
+
+# --- third-party notebook used only as a reference (not ours to redistribute) ---
+swin-unet-liver-tumor-segmentation.ipynb
+
+# --- local tooling / junk ---
+.claude/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc

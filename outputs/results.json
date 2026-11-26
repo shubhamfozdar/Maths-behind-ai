@@ -1,0 +1,119 @@
+{
+  "config": {
+    "OUT_DIR": "outputs",
+    "IMG_SIZE": "256",
+    "SPLIT": "(0.7, 0.1, 0.2)",
+    "SEED": "42",
+    "CLASS_NAMES": "['Background', 'Liver', 'Tumor']",
+    "PATCH": "4",
+    "EMBED_DIM": "48",
+    "DEPTHS": "(2, 2, 2, 2)",
+    "HEADS": "(3, 6, 12, 24)",
+    "WINDOW": "8",
+    "MLP_RATIO": "4.0",
+    "DROP_PATH": "0.1",
+    "TRAIN_BUDGET_MIN": "50",
+    "BATCH": "16",
+    "STEPS_PER_EPOCH": "300",
+    "LR": "0.0006",
+    "WEIGHT_DECAY": "0.05",
+    "WARMUP_FRAC": "0.05",
+    "CE_WEIGHTS": "(0.5, 1.0, 3.0)",
+    "SAMPLE_W": "{'tumor': 4.0, 'liver': 2.0, 'empty': 0.4}",
+    "VAL_MAX_SLICES": "1500",
+    "AMP": "True",
+    "NUM_THREADS": "16"
+  },
+  "dataset": {
+    "slices": 58638,
+    "patients": 131,
+    "test_patients": 26,
+    "val_patients": 13,
+    "train_patients": 92,
+    "train_slices": 40838,
+    "val_slices": 4340,
+    "test_slices": 13460
+  },
+  "model": {
+    "parameters_M": 6.832023,
+    "GMACs": 2.101346304
+  },
+  "training": {
+    "epochs": 9,
+    "steps": 2700,
+    "minutes": 49.30746049880982,
+    "best_epoch": 9,
+    "best_val_dice_mean": 0.6153222127666542,
+    "device": "cuda"
+  },
+  "test_pooled": {
+    "Liver": {
+      "Dice": 0.8335198419563452,
+      "IoU": 0.714559811591027,
+      "Precision": 0.8099007702726984,
+      "Recall": 0.8585578975695389,
+      "Specificity": 0.9958189523193843
+    },
+    "Tumor": {
+      "Dice": 0.582409287204281,
+      "IoU": 0.41084445739325953,
+      "Precision": 0.590019104053127,
+      "Recall": 0.5749932672432619,
+      "Specificity": 0.9993413198969096
+    }
+  },
+  "test_patient_level": {
+    "Liver": {
+      "Dice": [
+        0.8309658926696353,
+        0.07307983338715686
+      ],
+      "IoU": [
+        0.7169606923726625,
+        0.10254482132478777
+      ],
+      "Precision": [
+        0.8187981126301538,
+        0.09122063849533397
+      ],
+      "Recall": [
+        0.8517663909867623,
+        0.09211795405155368
+      ],
+      "Specificity": [
+        0.9949762573523295,
+        0.0035221470711285794
+      ]
+    },
+    "Tumor": {
+      "Dice": [
+        0.35161169695864763,
+        0.290290793510569
+      ],
+      "IoU": [
+        0.2521317123521684,
+        0.23203315964436927
+      ],
+      "Precision": [
+        0.4068012498262386,
+        0.34510023084249175
+      ],
+      "Recall": [
+        0.38290355893306605,
+        0.2835767097572233
+      ],
+      "Specificity": [
+        0.9992652464727546,
+        0.000725929986883207
+      ]
+    }
+  },
+  "test_roc_auc_tumor": 0.9670606851577759,
+  "test_ap_tumor": 0.5721008777618408,
+  "hd95_tumor_median_px512": 34.91424919657297,
+  "slice_detection": {
+    "sensitivity": 0.7553580763199164,
+    "specificity": 0.9240495366761929,
+    "precision": 0.6223083548664944
+  }
+}

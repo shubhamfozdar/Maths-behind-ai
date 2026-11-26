@@ -1,0 +1,9 @@
+item,value
+Parameters (M),6.832023
+GMACs / slice,2.101346304
+Input size,256×256
+Inference ms / slice (batch 32),21.604474444623158
+Throughput (slices/s),46.28670799482819
+Training time (min),49.30746049880982
+Training steps,2700
+Peak GPU memory (GB),1.95361328125

@@ -1,0 +1,3 @@
+metric,value
+ROC AUC (tumor),0.9670607
+Average precision (tumor),0.5721009

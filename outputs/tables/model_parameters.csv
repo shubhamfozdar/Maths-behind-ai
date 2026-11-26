@@ -1,0 +1,8 @@
+component,parameters (M)
+Patch embedding,0.001
+Encoder Swin stages,4.739
+Patch merging,0.39
+Decoder Swin stages,1.179
+Patch expanding + skip fusion,0.485
+Final expand + head,0.038
+TOTAL,6.832
